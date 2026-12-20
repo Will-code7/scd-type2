@@ -1,0 +1,7 @@
+customer_id,customer_name,email,city,changed_at
+1,Ana Smith,ana@example.com,Tbilisi,2026-01-01 09:00:00
+2,David Brown,david@example.com,Batumi,2026-01-02 10:00:00
+1,Ana Smith,ana@example.com,London,2026-02-15 12:00:00
+2,David Brown,david.brown@example.com,Batumi,2026-03-01 08:30:00
+1,Ana Smith,ana.smith@example.com,London,2026-04-10 14:00:00
+3,Mariam Jones,mariam@example.com,Kutaisi,2026-04-12 11:00:00
